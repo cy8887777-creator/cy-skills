@@ -1,6 +1,6 @@
 # cy 技能库总索引
 
-> 更新：2026-11-24 加注可见性。名字格式 `{类型}-{线}-{作者}-{能力}`；【手动】= 需用户点名不自动触发。
+> 更新：2026-12-01 新增 brand 线 36 技能（arnab 收编 en 版 27 + cy 重写 cn 版 8 + flow 总入口，全部已推 GitHub）。2026-11-24 加注可见性。名字格式 `{类型}-{线}-{作者}-{能力}`；【手动】= 需用户点名不自动触发。
 > 可见性标记：**【公开】**=已入库 GitHub cy-skills 仓库；**【私人】**=涉及个人/公司隐私，不上仓库；**【不上库】**=用户裁决不入库（社区技能/插件配套/残留）。查用法读技能自身 SKILL.md。
 
 ## sale 线（售前）
@@ -126,6 +126,50 @@
 - `solo-dev-line-matt-arch-improve`【不上库】【手动】｜深模块重构机会扫描
 - `solo-dev-line-matt-pocock-skills-setup`【不上库】【手动】｜工程技能约定配置
 - `solo-dev-line-matt-ts-modules-setup`【不上库】【手动】｜TS 深模块约定配置
+
+## brand 线（品牌与市场）
+
+**海外 en 系（arnab 收编改造，市场边界：海外）**
+- `solo-brand-line-arnab-brand-profile-setup-en`【公开】｜品牌档案建档总线（全 brand 线开工先读，写 .agents/brand-context.md）
+- `solo-brand-line-arnab-brand-strategy-plan-en`【公开】｜品牌战略报告（问卷→12 节，主干出口）
+- `solo-brand-line-arnab-brand-positioning-plan-en`【公开】｜品牌定位（品类三层/竞争地图/定位声明）
+- `solo-brand-line-arnab-audience-persona-gen-en`【公开】｜受众画像（三层画像/persona/受众语言/反向定义）
+- `solo-brand-line-arnab-brand-health-audit-en`【公开】｜品牌健康诊断（6 维评分卡 30 分制）
+- `solo-brand-line-arnab-competitor-brand-scan-en`【公开】｜竞品品牌扫描（档案/坐标图，数据纪律内置）
+- `solo-brand-line-arnab-brand-architecture-plan-en`【公开】｜多品牌架构（四模型/层级图/命名决策树）
+- `solo-brand-line-arnab-rebrand-transition-plan-en`【公开】｜品牌重塑（资产审计/范围决策/过渡叙事）
+- `solo-brand-line-arnab-brand-naming-gen-en`【公开】｜海外品牌命名（双模式/评分表/Top5）
+- `solo-brand-line-arnab-brand-story-writer-en`【公开】｜品牌故事（长/短/一句话三版）
+- `solo-brand-line-arnab-brand-manifesto-writer-en`【公开】｜品牌宣言（完整版+短版）
+- `solo-brand-line-arnab-brand-voice-guide-en`【公开】｜语气规范（语气轴/词表/渠道调整）
+- `solo-brand-line-arnab-brand-messaging-plan-en`【公开】｜信息架构（核心信息/tagline/证据库/禁说清单）
+- `solo-brand-line-arnab-visual-identity-brief-en`【公开】｜视觉识别 brief（给设计师，非设计稿）
+- `solo-brand-line-arnab-brand-guidelines-doc-en`【公开】｜品牌手册汇总（缺上游拒跑）
+- `solo-brand-line-arnab-packaging-design-brief-en`【公开】｜包装设计 brief（按面层级/开箱五层）
+- `solo-brand-line-arnab-brand-metric-framework-en`【公开】｜品牌度量体系（漏斗指标/记分卡/ROI 框架）
+- `solo-brand-line-arnab-brand-partnership-plan-en`【公开】｜品牌联名合作（筛选评分/协议要点/保护条款）
+- `solo-brand-line-arnab-ecom-growth-plan-en`【公开】｜DTC 电商增长方案（单位经济/渠道组合/复购）
+- `solo-brand-line-arnab-edm-flow-plan-en`【公开】｜EDM 邮件营销（lead magnet/送达率/基准）
+- `solo-brand-line-arnab-whatsapp-ops-plan-en`【公开】｜WhatsApp 私域（中东/东南亚 BSP/自动化 flow）
+- `solo-brand-line-arnab-ugc-ops-plan-en`【公开】｜UGC 内容资产体系（评论系统/创作者项目/合规）
+- `solo-brand-line-arnab-b2b-brand-plan-en`【公开】｜B2B 品牌营销（委员会映射/思想领导力/ABM）
+- `solo-brand-line-arnab-meta-ads-plan-en`【公开】｜Meta(FB/IG) 投放方案（Pixel/受众/素材/扩量）
+- `solo-brand-line-arnab-google-ads-plan-en`【公开】｜Google Ads 投放方案（Search/Shopping/PMax/出价）
+- `solo-brand-line-arnab-kol-campaign-plan-en`【公开】｜海外 KOL 达人合作（分层报价/外联/brief/协议）
+- `solo-brand-line-arnab-aso-optimizer-en`【公开】｜应用商店优化（关键词/截图/评分/A/B 测试）
+
+**大陆 cn 系（cy 中文重写，规则层含广告法红线与案头/待验证纪律）**
+- `solo-brand-line-cy-brand-strategy-plan-cn`【公开】｜中文品牌战略报告（18 题问卷→12 节，竞品待验证标注）
+- `solo-brand-line-cy-brand-naming-gen-cn`【公开】｜中文品牌命名（八大方向/八项测试/商标类目表/显著性合规）
+- `solo-brand-line-cy-brand-positioning-plan-cn`【公开】｜中文品牌定位（国内品类语境/定位声明中文句式）
+- `solo-brand-line-cy-audience-persona-gen-cn`【公开】｜中文受众画像（国内平台生态/假设性引语强制标注）
+- `solo-brand-line-cy-brand-health-audit-cn`【公开】｜中文品牌诊断（6 维评分卡/素材降级指令）
+- `solo-brand-line-cy-brand-messaging-plan-cn`【公开】｜中文信息架构与广告语（广告法极限词自查必跑）
+- `solo-brand-line-cy-brand-voice-guide-cn`【公开】｜中文语气规范（标点/称谓/网络语边界/五渠道调整）
+- `solo-brand-line-cy-brand-story-writer-cn`【公开】｜中文品牌故事（三版中文字数口径/禁企业腔）
+
+**总入口编排**
+- `flow-brand-line-cy-brand-plan-pipeline`【公开】｜brand 域总入口（市场路由→建档→分发路由表→全案链→docx/pptx 成稿接力）
 
 ## plugin 类型（插件配套）
 - `plugin-tool-bilibili`【不上库】｜B 站工具（search/video/subtitles/playurl）使用指南

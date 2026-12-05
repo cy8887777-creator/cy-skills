@@ -1,6 +1,6 @@
 ---
 name: solo-tool-line-cy-skills-index
-description: "cy 技能库总索引（140 技能，11 条场景线）：按线编目全部本地技能的名字、一句话能力与作者。当用户问「有哪些技能 / 有没有能干 X 的技能 / 某技能是谁写的 / 用哪个技能做 X」，或需要按业务场景定位技能时，先读本目录下的 INDEX.md 再定位具体技能。只做索引导航，不执行任何技能。"
+description: "cy 技能库总索引（144 技能，12 条场景线）：按线编目全部本地技能的名字、一句话能力与作者。当用户问「有哪些技能 / 有没有能干 X 的技能 / 某技能是谁写的 / 用哪个技能做 X」，或需要按业务场景定位技能时，先读本目录下的 INDEX.md 再定位具体技能。只做索引导航，不执行任何技能。"
 ---
 
 # cy-skills 索引
@@ -15,9 +15,9 @@ description: "cy 技能库总索引（140 技能，11 条场景线）：按线�
 
 ## 命名规范（新增/改名技能必须遵守）
 
-- 场景线 10 条：sale（售前）/ prd / doc（文档）/ ue（原型）/ ux（动效）/ ui / img（图像）/ front / tool / dev
+- 场景线 12 条：sale（售前）/ prd / doc（文档）/ ue（原型）/ ux（动效）/ ui / img（图像）/ front / tool / dev / test（测试）/ brand（品牌）
 - 复合线合法：ux-ui、front-ui、ui-ux-front、ue-ui-front
-- 作者：cy / matt / emil / jk / xjk / ky / hucaidan / pbakaus / Nutlope / Leonxlnx / anthropic / openai / X（来源不明）
+- 作者：cy / matt / emil / jk / xjk / ky / hucaidan / pbakaus / Nutlope / Leonxlnx / anthropic / openai / pk（petrkindlmann）/ X（来源不明）
 - 字符集：全小写 [a-z0-9._~-]（大写会被静默丢弃）
 - SKILL.md 的 `name:` 行必须与目录名完全一致
 

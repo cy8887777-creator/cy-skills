@@ -1,6 +1,6 @@
 # cy 技能库总索引
 
-> 更新：2026-12-01 新增 brand 线 36 技能（arnab 收编 en 版 27 + cy 重写 cn 版 8 + flow 总入口，全部已推 GitHub）。2026-11-24 加注可见性。名字格式 `{类型}-{线}-{作者}-{能力}`；【手动】= 需用户点名不自动触发。
+> 更新：2026-12-05 新增 test 线 4 技能（pk 社区收编：agentic E2E/接口断言/落库断言/AI 用例生成，全部已推 GitHub）。2026-12-03 新增 tool 线 1 技能（daymade 社区收编：照片转扫描件）。2026-12-01 新增 brand 线 36 技能（arnab 收编 en 版 27 + cy 重写 cn 版 8 + flow 总入口，全部已推 GitHub）。2026-11-24 加注可见性。名字格式 `{类型}-{线}-{作者}-{能力}`；【手动】= 需用户点名不自动触发。
 > 可见性标记：**【公开】**=已入库 GitHub cy-skills 仓库；**【私人】**=涉及个人/公司隐私，不上仓库；**【不上库】**=用户裁决不入库（社区技能/插件配套/残留）。查用法读技能自身 SKILL.md。
 
 ## sale 线（售前）
@@ -103,6 +103,7 @@
 - `solo-tool-line-matt-grill-docs`【公开】【手动】｜追问+沉淀术语表/ADR
 - `solo-tool-line-matt-batch-grill`【公开】【手动】｜决策树批量追问
 - `solo-tool-line-matt-questionnaire`【公开】【手动】｜结构化问卷生成
+- `solo-tool-line-daymade-photo-scanned-pdf`【不上库】｜文件照片转扫描件（透视矫正+noteshrink 提白+A4 PDF+整份核验；含合成手写签名管线）
 
 ## dev 线（工程）
 - `solo-dev-line-X-code-verify`【公开】【手动】｜代码修改后验证闭环
@@ -126,6 +127,14 @@
 - `solo-dev-line-matt-arch-improve`【不上库】【手动】｜深模块重构机会扫描
 - `solo-dev-line-matt-pocock-skills-setup`【不上库】【手动】｜工程技能约定配置
 - `solo-dev-line-matt-ts-modules-setup`【不上库】【手动】｜TS 深模块约定配置
+
+## test 线（测试）
+
+来源：petrkindlmann/qa-skills（MIT，50 个 QA 技能，本线收编 4 个）
+- `solo-test-line-pk-agentic-browser-testing`【公开】【手动】｜目标驱动智能体 E2E（自然语言目标→浏览器自主探索+断言，配 browser-use 用）
+- `solo-test-line-pk-api-testing`【公开】【手动】｜REST/GraphQL 接口断言（Schema/鉴权/CRUD/错误码/分页，契约全覆盖）
+- `solo-test-line-pk-database-testing`【公开】【手动】｜落库数据断言（完整性/迁移/约束/种子数据，支持 MySQL，配合 GUI/接口操作查库验证）
+- `solo-test-line-pk-ai-test-generation`【公开】【手动】｜从需求/PRD 生成测试（需求提取→覆盖矩阵→场景→断言→测试代码分阶段流水线）
 
 ## brand 线（品牌与市场）
 
